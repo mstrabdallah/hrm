@@ -1,0 +1,40 @@
+.assetsPage .customeStatus {
+  height: 28px;
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
+}
+.assetsPage .filePreviewCard {
+  gap: 1rem;
+}
+.assetsPage .filePreviewCard .name {
+  width: -webkit-fit-content !important;
+  width: -moz-fit-content !important;
+  width: fit-content !important;
+}
+.assetsPage .filePreviewCard .uploadFileBox {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-top: 20px;
+  background: #f4f9fb;
+  border: 1px dashed var(--color-primary);
+  border-radius: 15px;
+}
+.assetsPage .filePreviewCard .uploadFileBox.hidden {
+  display: none;
+}
+.assetsPage .filePreviewCard .uploadFileBox input[type=file] {
+  opacity: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+.assetsPage .filePreviewCard .uploadFileBox .title {
+  color: var(--color-primary);
+}

@@ -1,0 +1,166 @@
+.search input {
+  height: 38px;
+}
+
+.addRolePage h2,
+.addRolePage h4 {
+  font-weight: 500;
+  font-size: 14px;
+  text-transform: capitalize;
+  color: var(--color-f-primary);
+}
+.addRolePage h2:lang(en),
+.addRolePage h4:lang(en) {
+  letter-spacing: 0.003em;
+}
+.addRolePage h2 {
+  font-size: 16px;
+}
+.addRolePage h4 {
+  font-weight: 400;
+}
+.addRolePage form .head .buttonS6 {
+  color: var(--color-f-primary);
+}
+.addRolePage form .permissionColS1,
+.addRolePage form .permissionColS2 {
+  margin-bottom: 45px;
+}
+.addRolePage form .permissionColS1 h2,
+.addRolePage form .permissionColS2 h2 {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--color-primary);
+  text-transform: capitalize;
+  margin-bottom: 18px;
+}
+.addRolePage form .permissionColS2 {
+  margin-bottom: 20px;
+}
+.addRolePage form .permissionBox {
+  margin-bottom: 20px;
+}
+.addRolePage form .permissionBox .boxHead {
+  margin-bottom: 20px;
+}
+@media (max-width: 500px) {
+  .addRolePage form .sectionS2 .head {
+    justify-content: flex-end;
+  }
+  .addRolePage form .sectionS2 .head h2 {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  .addRolePage form .sectionS2 .permissionBox .boxHead {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+  .addRolePage form .sectionS2 .permissionBox .boxHead h4 {
+    align-self: flex-start;
+    margin-bottom: 10px;
+  }
+}
+
+.attendancePage .multipleSelect {
+  border: 1px solid #d8d8d8;
+  border-radius: 5px;
+}
+.attendancePage .multipleSelect span {
+  display: block;
+  width: 100%;
+  box-shadow: none;
+  border: none;
+}
+.attendancePage .multipleSelect span.select2-selection {
+  box-shadow: none;
+  min-height: 48px;
+}
+.attendancePage .multipleSelect input {
+  border: none !important;
+}
+.attendancePage .multipleSelect ul {
+  height: 100%;
+  gap: 10px;
+}
+.attendancePage .multipleSelect ul li {
+  margin: 0 !important;
+  flex-direction: row-reverse !important;
+  gap: 20px;
+}
+.attendancePage .multipleSelect ul li:last-of-type {
+  display: none;
+}
+.attendancePage .multipleSelect ul li .select2-selection__choice__remove {
+  background-image: url("/hrm/src/icons/deleteCircle.svg") !important;
+  background-size: cover !important;
+  width: 15px !important;
+  height: 15px !important;
+  color: #fff;
+  cursor: pointer;
+}
+.attendancePage .customeSelect {
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+  border: 1px solid #f9f9f9;
+  border-radius: 6px;
+  padding: 0 10px;
+  -webkit-padding-start: 0;
+          padding-inline-start: 0;
+  gap: 10px;
+}
+.attendancePage .customeSelect select {
+  padding: 0 10px;
+  height: 38px;
+  font-weight: 500;
+  border: none !important;
+  -webkit-padding-end: 30px;
+          padding-inline-end: 30px;
+}
+.attendancePage .customeSelect p {
+  min-width: 130px;
+}
+.attendancePage .form-switch {
+  padding: 0;
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.attendancePage .form-switch .form-check-input {
+  width: 50px;
+  height: 26px;
+  box-shadow: none;
+  border: 1px solid var(--color-primary);
+  margin: 0;
+  -webkit-margin-start: 10px;
+          margin-inline-start: 10px;
+}
+.attendancePage .form-switch .form-check-input:checked {
+  background-color: var(--color-primary);
+}
+
+.salaryPage .title {
+  color: var(--color-f-primary);
+  font-weight: 500;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+.salaryPage .detailsTabsHead {
+  flex-wrap: nowrap;
+}
+.salaryPage .detailsTabsHead .nav-link {
+  padding: 10px 9px;
+  font-size: 14px;
+  height: 100%;
+}
+.salaryPage .inputCheckbox {
+  width: 100%;
+  border: 1px solid #efefef;
+  border-radius: 6px;
+  padding: 10px 15px;
+  justify-content: space-between;
+  flex-direction: row-reverse;
+}
+.salaryPage .inputCheckbox p {
+  color: #868686;
+}

@@ -1,0 +1,122 @@
+.employees .drawerS1 .cardS1 {
+  margin-top: 16px;
+}
+.employees .addRolePage .pageS1 .sectionS2 .head.withBorder {
+  margin-bottom: 0;
+}
+.employees .addRolePage h2,
+.employees .addRolePage h3 {
+  font-weight: 500;
+  font-size: 14px;
+  text-transform: capitalize;
+  color: var(--color-f-primary);
+}
+.employees .addRolePage h2:lang(en),
+.employees .addRolePage h3:lang(en) {
+  letter-spacing: 0.003em;
+}
+.employees .addRolePage h2 {
+  font-size: 16px;
+}
+.employees .addRolePage h3 {
+  font-weight: 400;
+}
+.employees .addRolePage form .head .buttonS6 {
+  color: var(--color-f-primary);
+}
+.employees .addRolePage form .permissionBox {
+  margin-bottom: 20px;
+}
+.employees .addRolePage form .permissionBox .boxHead {
+  margin-bottom: 20px;
+}
+@media (max-width: 500px) {
+  .employees .addRolePage form .permissionBox .boxHead {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+  .employees .addRolePage form .permissionBox .boxHead h3 {
+    align-self: flex-start;
+    margin-bottom: 10px;
+  }
+}
+.employees .mainContent {
+  padding: 0 20px;
+  margin-bottom: 20px;
+}
+.employees .mainContent .checks > div:first-of-type {
+  margin-bottom: 25px;
+}
+@media (max-width: 500px) {
+  .employees .mainContent {
+    padding: 24px;
+  }
+}
+.employees .uploadPhoto {
+  border: 1px solid #d8d8d8;
+  border-radius: 6px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.employees .uploadPhoto .uploadIcon {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  opacity: 0.5;
+}
+.employees .uploadPhoto .uploadIcon input {
+  display: none;
+}
+@media (max-width: 576px) {
+  .employees .uploadPhoto {
+    width: 137px;
+    height: 121px;
+    margin: 0 auto;
+    order: 1;
+  }
+}
+.employees .buttons .cancel {
+  background: #868686;
+  border-color: #868686;
+  color: #fff;
+}
+.employees .addEvaluation .contentDrawer {
+  height: 100%;
+  padding-bottom: 10px;
+}
+.employees .addEvaluation .drawerS1 {
+  border-bottom: 1px solid #efefef;
+}
+.employees .addEvaluation .drawerS1 .question {
+  padding: 30px;
+  border-top: 1px solid #efefef;
+}
+.employees .addEvaluation .drawerS1 .ant-collapse {
+  background: none;
+}
+.employees .addEvaluation .drawerS1 .ant-collapse .ant-collapse-header-text {
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: capitalize;
+  color: var(--color-f-primary);
+}
+.employees .addEvaluation .drawerS1 .ant-collapse svg {
+  font-size: 20px !important;
+  transition: 1s;
+}
+.employees .addEvaluation .drawerS1 .ant-collapse .ant-collapse-header {
+  gap: 10px;
+  padding: 0px;
+  display: flex;
+  align-items: center;
+}
+.employees .addEvaluation .drawerS1 .collapsed svg {
+  color: var(--color-f-primary);
+}
+.employees .addEvaluation .drawerS1 .collapsed .ant-collapse-expand-icon svg {
+  transition: 1s;
+  rotate: 180deg;
+}

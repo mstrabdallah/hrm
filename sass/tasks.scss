@@ -1,0 +1,107 @@
+@import "_variables";
+
+.tasksPage {
+  .formS1 {
+    display: none;
+    &.show {
+      display: block;
+    }
+    .contentForm {
+      border-bottom: 1px solid #eaeaea;
+      margin-bottom: 20px;
+      padding-bottom: 5px;
+    }
+  }
+  .buttonS2 {
+    transition: all 0.4s;
+
+    &.withBorder {
+      svg {
+        width: 10px;
+        transition: all 0.5s;
+      }
+    }
+
+    &.resetBtn {
+      color: #868686;
+      border: 1px solid #868686;
+    }
+
+    &.show {
+      border-color: $c-p;
+      svg {
+        rotate: 180deg;
+      }
+    }
+  }
+
+  .search {
+    .icons {
+      .icon {
+        height: 35px;
+        width: 35px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 6px;
+        cursor: pointer;
+
+        &.active {
+          background: $c-p;
+
+          svg {
+            path {
+              stroke: #fff;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .taskMember {
+    margin-top: 20px;
+
+    h4 {
+      font-weight: 400;
+      font-size: 14px;
+      color: $c-f-p;
+    }
+  }
+
+  .members {
+    li {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      width: 30px;
+      height: 30px;
+
+      &:first-of-type {
+        left: 0 !important;
+      }
+
+      @for $i from 2 through 5 {
+        &:nth-of-type(#{$i}) {
+          left: #{-7 * $i}px;
+        }
+      }
+
+      img {
+        border: 2px solid #fff;
+        border-radius: 50%;
+        width: 30px;
+        height: 30px;
+      }
+
+      &.number {
+        border: 2px solid #fff;
+        background-color: $c-p;
+        color: #fff;
+        left: -40px;
+      }
+    }
+  }
+}

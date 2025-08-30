@@ -1,0 +1,87 @@
+.tasksPage .formS1 {
+  display: none;
+}
+.tasksPage .formS1.show {
+  display: block;
+}
+.tasksPage .formS1 .contentForm {
+  border-bottom: 1px solid #eaeaea;
+  margin-bottom: 20px;
+  padding-bottom: 5px;
+}
+.tasksPage .buttonS2 {
+  transition: all 0.4s;
+}
+.tasksPage .buttonS2.withBorder svg {
+  width: 10px;
+  transition: all 0.5s;
+}
+.tasksPage .buttonS2.resetBtn {
+  color: #868686;
+  border: 1px solid #868686;
+}
+.tasksPage .buttonS2.show {
+  border-color: var(--color-primary);
+}
+.tasksPage .buttonS2.show svg {
+  rotate: 180deg;
+}
+.tasksPage .search .icons .icon {
+  height: 35px;
+  width: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.tasksPage .search .icons .icon.active {
+  background: var(--color-primary);
+}
+.tasksPage .search .icons .icon.active svg path {
+  stroke: #fff;
+}
+.tasksPage .taskMember {
+  margin-top: 20px;
+}
+.tasksPage .taskMember h4 {
+  font-weight: 400;
+  font-size: 14px;
+  color: var(--color-f-primary);
+}
+.tasksPage .members li {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+}
+.tasksPage .members li:first-of-type {
+  left: 0 !important;
+}
+.tasksPage .members li:nth-of-type(2) {
+  left: -14px;
+}
+.tasksPage .members li:nth-of-type(3) {
+  left: -21px;
+}
+.tasksPage .members li:nth-of-type(4) {
+  left: -28px;
+}
+.tasksPage .members li:nth-of-type(5) {
+  left: -35px;
+}
+.tasksPage .members li img {
+  border: 2px solid #fff;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+}
+.tasksPage .members li.number {
+  border: 2px solid #fff;
+  background-color: var(--color-primary);
+  color: #fff;
+  left: -40px;
+}

@@ -1,0 +1,45 @@
+@import "_variables";
+
+.assetsPage {
+  .customeStatus {
+    height: 28px;
+    width: max-content;
+  }
+
+  .filePreviewCard {
+    gap: 1rem;
+    .name {
+      width: fit-content !important;
+    }
+
+    .uploadFileBox {
+      height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      margin-top: 20px;
+      background: #f4f9fb;
+      border: 1px dashed $c-p;
+      border-radius: 15px;
+
+      &.hidden {
+        display: none;
+      }
+
+      input[type="file"] {
+        opacity: 0;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        cursor: pointer;
+      }
+
+      .title {
+        color: $c-p;
+      }
+    }
+  }
+}
